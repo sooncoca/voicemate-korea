@@ -1,0 +1,14 @@
+{
+  "name": "voicemate-korea",
+  "version": "1.0.0",
+  "description": "AI voice guide for hidden Korean travel spots via Twilio",
+  "main": "src/index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "twilio": "^5.0.0"
+  }
+}
